@@ -46,7 +46,7 @@ I'm interested in collaborating with developers, researchers, students and innov
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/kezanomoni
+https://kezanomoni.github.io/
 
 ---
 
